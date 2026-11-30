@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://obi2kenobi.github.io/"><img alt="Website" src="https://img.shields.io/badge/Website-obi2kenobi.github.io-1f6f4a?style=for-the-badge"></a>
   <a href="https://www.upwork.com/freelancers/~01b3e069332b8f9d7e?viewMode=1"><img alt="Hire me on Upwork" src="https://img.shields.io/badge/Hire%20me-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white"></a>
   <a href="http://www.gruppocamarlinghi.it"><img alt="Gruppo Camarlinghi" src="https://img.shields.io/badge/Gruppo%20Camarlinghi-Florence%2C%20IT-1f6feb?style=for-the-badge"></a>
 </p>
@@ -16,7 +17,7 @@
 
 I work inside a multi-division industrial group in Florence (garden furniture, building materials, biofuels, packaging). Most of what I build is used every day by the accounting, purchasing, logistics and sales teams — so it has to be correct, not just demo-ready.
 
-| | |
+| Area | What I build |
 |---|---|
 | 🧾 **Finance & accounting automation** | Periodic financial statements, quarterly checks, fixed assets, Intrastat, bank risk reports, direct-cost accounting, purchase-invoice registration |
 | 🔗 **Microsoft Dynamics 365 Business Central** | API/OData integrations, data checks, sandbox-first testing, a field-level map of the endpoints I use |
