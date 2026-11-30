@@ -8,6 +8,8 @@
 <p align="center">
   <a href="https://obi2kenobi.github.io/"><img alt="Website" src="https://img.shields.io/badge/Website-obi2kenobi.github.io-1f6f4a?style=for-the-badge"></a>
   <a href="https://www.upwork.com/freelancers/~01b3e069332b8f9d7e?viewMode=1"><img alt="Hire me on Upwork" src="https://img.shields.io/badge/Hire%20me-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/luca-camarlinghi/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-luca--camarlinghi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:luca@gruppocamarlinghi.it"><img alt="Email" src="https://img.shields.io/badge/Email-luca%40gruppocamarlinghi.it-555?style=for-the-badge&logo=maildotru&logoColor=white"></a>
   <a href="http://www.gruppocamarlinghi.it"><img alt="Gruppo Camarlinghi" src="https://img.shields.io/badge/Gruppo%20Camarlinghi-Florence%2C%20IT-1f6feb?style=for-the-badge"></a>
 </p>
 
@@ -51,7 +53,7 @@ I work inside a multi-division industrial group in Florence (garden furniture, b
 - an existing Apps Script codebase cleaned up, tested and safely redeployed.
 
 Most of my work is private client and company code; I'm happy to walk through anonymised examples on a call.
-**→ [Contact me on Upwork](https://www.upwork.com/freelancers/~01b3e069332b8f9d7e?viewMode=1)**
+**→ [luca@gruppocamarlinghi.it](mailto:luca@gruppocamarlinghi.it) · [LinkedIn](https://www.linkedin.com/in/luca-camarlinghi/) · [Upwork](https://www.upwork.com/freelancers/~01b3e069332b8f9d7e?viewMode=1)**
 
 <details>
 <summary>🇮🇹 In italiano</summary>
@@ -65,6 +67,6 @@ Lavoro dentro un gruppo industriale fiorentino con più divisioni e costruisco i
 - **Controlli contabili automatici**: bilancio periodico, controlli trimestrali, cespiti, Intrastat, Centrale Rischi, costi diretti.
 - **Sviluppo assistito dall'AI** con un metodo preciso: prima il test che fallisce, poi il codice, niente va in linea senza prove verdi.
 
-Se hai un ERP, dei fogli di calcolo o dei passaggi manuali da rendere affidabili, scrivimi su [Upwork](https://www.upwork.com/freelancers/~01b3e069332b8f9d7e?viewMode=1).
+Se hai un ERP, dei fogli di calcolo o dei passaggi manuali da rendere affidabili, scrivimi a [luca@gruppocamarlinghi.it](mailto:luca@gruppocamarlinghi.it), su [LinkedIn](https://www.linkedin.com/in/luca-camarlinghi/) o su [Upwork](https://www.upwork.com/freelancers/~01b3e069332b8f9d7e?viewMode=1).
 
 </details>
